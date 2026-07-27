@@ -1,0 +1,15 @@
+{
+  "name": "Turing Study Pro V4",
+  "short_name": "TuringPro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2103/2103832.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
